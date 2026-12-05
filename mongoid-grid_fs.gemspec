@@ -16,7 +16,7 @@ Gem::Specification.new do |spec|
   spec.files        = Dir['{lib}/**/*'] + ['LICENSE', 'Rakefile', 'README.md']
   spec.require_path = 'lib'
 
-  spec.add_development_dependency 'minitest', '~> 5.0'
+  spec.add_development_dependency 'minitest', '>= 5.0', '< 7'
   spec.add_development_dependency 'pry'
   spec.add_development_dependency 'rails'
 
