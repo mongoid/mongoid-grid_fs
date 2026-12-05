@@ -2,6 +2,7 @@
 
 * [#96](https://github.com/mongoid/mongoid-grid_fs/pull/96): Allow minitest 6 and upgrade SimpleCov to 1.3 in development - [@dblock](https://github.com/dblock).
 * [#97](https://github.com/mongoid/mongoid-grid_fs/pull/97): Upgrade actions/checkout to v7 in the test workflow - [@dblock](https://github.com/dblock).
+* [#98](https://github.com/mongoid/mongoid-grid_fs/pull/98): Test against MongoDB 9.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.7.0 (2026/11/24)
