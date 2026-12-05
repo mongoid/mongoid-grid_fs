@@ -1,5 +1,6 @@
 ### 2.7.1 (Next)
 
+* [#96](https://github.com/mongoid/mongoid-grid_fs/pull/96): Allow minitest 6 and upgrade SimpleCov to 1.3 in development - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.7.0 (2026/11/24)

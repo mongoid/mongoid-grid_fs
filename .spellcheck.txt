@@ -62,6 +62,7 @@ Rethrow
 RSpec
 RuboCop
 RubyGems
+SimpleCov
 StringIO
 TODO
 txt
