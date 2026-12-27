@@ -3,6 +3,9 @@
 * [#96](https://github.com/mongoid/mongoid-grid_fs/pull/96): Allow minitest 6 and upgrade SimpleCov to 1.3 in development - [@dblock](https://github.com/dblock).
 * [#97](https://github.com/mongoid/mongoid-grid_fs/pull/97): Upgrade actions/checkout to v7 in the test workflow - [@dblock](https://github.com/dblock).
 * [#98](https://github.com/mongoid/mongoid-grid_fs/pull/98): Test against MongoDB 9.0 - [@dblock](https://github.com/dblock).
+* [#100](https://github.com/mongoid/mongoid-grid_fs/pull/100): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#100](https://github.com/mongoid/mongoid-grid_fs/pull/100): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#100](https://github.com/mongoid/mongoid-grid_fs/pull/100): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.7.0 (2026/11/24)
