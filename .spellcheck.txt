@@ -15,6 +15,7 @@ Changelog
 charset
 chunkSize
 dblock
+Dependabot
 dir
 efgh
 eg
@@ -62,6 +63,7 @@ Rethrow
 RSpec
 RuboCop
 RubyGems
+SHAs
 SimpleCov
 StringIO
 TODO
